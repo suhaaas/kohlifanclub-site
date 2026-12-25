@@ -1,0 +1,8 @@
+# Kohli 100 Fan Tracker — security.txt (RFC 9116)
+# Update the Contact email below with your actual security contact address.
+
+Contact: mailto:REPLACE-WITH-YOUR-EMAIL@EXAMPLE.COM
+Expires: 2027-12-31T23:59:59.000Z
+Preferred-Languages: en
+Policy: https://kohlifanclub.com/security-policy
+Acknowledgments: https://kohlifanclub.com/security-acknowledgments

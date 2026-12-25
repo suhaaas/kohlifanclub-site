@@ -1,0 +1,9 @@
+# Kohli 100 Fan Tracker — robots.txt
+
+User-agent: *
+Allow: /
+
+# Block crawling of source assets — they're not useful pages
+Disallow: /assets/
+
+Sitemap: https://kohlifanclub.com/sitemap.xml
